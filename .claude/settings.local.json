@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:gist.githubusercontent.com)",
+      "Bash(curl:*)",
+      "Bash(chmod +x:*)",
+      "Bash(python3:*)",
+      "Bash(/Users/dlai/dev_repo/AI-projects/claude-usage-cli/claude-usage:*)",
+      "Bash(claude:*)",
+      "Bash(/Users/dlai/dev_repo/AI-projects/claude-usage-cli/claude-usage-cli:*)",
+      "Bash(git init:*)",
+      "Bash(git remote:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
